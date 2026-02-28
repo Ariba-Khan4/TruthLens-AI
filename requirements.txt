@@ -1,0 +1,8 @@
+streamlit
+transformers
+torch
+tweepy
+requests
+safetensors
+fastapi
+uvicorn[standard]
